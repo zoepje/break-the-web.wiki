@@ -18,7 +18,7 @@ Voor mobiel kwam er een score van 97 uit, naast de verbeterpunten voor desktop k
 
 * Largest Contentful Paint element: Het grootste element dat moet worden geladen duurt iets te lang met laden op de telefoon.
 
-<img width="468" alt="Screenshot 2024-04-16 at 2 25 29 PM" src="https://github.com/zoepje/break-the-web/assets/144004461/cca4bdfb-b3a9-48de-8ae6-8336a04ced13">
+<img width="468" alt="Screenshot 2024-04-16 at 2 30 24 PM" src="https://github.com/zoepje/break-the-web/assets/144004461/ace15dc1-124f-44a6-a7a2-ea00ef1766d7">
 <img width="468" alt="Screenshot 2024-04-16 at 2 25 39 PM" src="https://github.com/zoepje/break-the-web/assets/144004461/c0479f81-d5a5-4f62-9f7f-91deccb83219">
 
 
