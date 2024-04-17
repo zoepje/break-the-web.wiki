@@ -32,7 +32,9 @@ Voor mobiel kwam er een score van 97 uit, naast de verbeterpunten voor desktop k
 Ik heb de website proberen te bedienen zonder mijn muis te gebruiken. Ik heb door de website gaan tabben en er is geen focus om de elementen waardoor je niet ziet waar je op de website bent. 
 
 # JavaScript
-Als je JavaScript uit hebt staan dan.
+Als je JavaScript uit hebt staan dan werkt het menu op de mobiel niet meer, waardoor je niet meer door de site kan navigeren. Ook is de carrousel weg met quotes van leerlingen inplaats hiervan zie een heel groot gekleurd vak.
+
+https://github.com/zoepje/break-the-web/assets/144004461/ba8d153c-0d23-40a3-8bbb-f299e52ca10b
 
 # Ad/content blockers
 De website werkt nog steeds goed als je een ad/content blocker gebruikt.
