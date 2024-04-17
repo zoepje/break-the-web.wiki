@@ -1,13 +1,13 @@
 # Performance test
 Ik heb mijn middelbare school website getest www.bertrand.nl. Uit de lighthouse performance test voor desktop kwam een score van 99. Dit is een veel betere score dan dat ik had verwacht. Er waren wel een aantal punten die nog verbeterd konden worden:
 
-* Page prevented back/forward cache restoration: Dit betekend dat er geen bfcache wordt aangemaakt waardoor als je terug navigeert naar een pagina wordt deze pagina helemaal opnieuw geladen. Dit kan niet opgelost worden doordat de website gebruik maakt van delegate.
+* **Page prevented back/forward cache restoration:** Dit betekend dat er geen bfcache wordt aangemaakt waardoor als je terug navigeert naar een pagina wordt deze pagina helemaal opnieuw geladen. Dit kan niet opgelost worden doordat de website gebruik maakt van delegate.
 
-* Minify JavaScript: Door whitespace en ongebruikte code te deleten hoeft de browser minder data op te halen. 
+* **Minify JavaScript:** Door whitespace en ongebruikte code te deleten hoeft de browser minder data op te halen. 
 
-* Properly size images: De fotos die op de website gebruikt worden, zijn kleiner weergegeven dan wat ze werkelijk zijn.
+* **Properly size images:** De fotos die op de website gebruikt worden, zijn kleiner weergegeven dan wat ze werkelijk zijn.
 
-* Reduce unused CSS: Er is CSS code die niet gebruikt wordt door dit te deleten zorg je ervoor dat de browser minder data hoeft op te halen en wordt de website wat sneller. 
+* **Reduce unused CSS:** Er is CSS code die niet gebruikt wordt door dit te deleten zorg je ervoor dat de browser minder data hoeft op te halen en wordt de website wat sneller. 
 
 <img width="468" alt="Screenshot 2024-04-16 at 1 57 31 PM" src="https://github.com/zoepje/break-the-web/assets/144004461/7ec65738-74be-4785-b57d-83458038d4fc">
 <img width="468" alt="Screenshot 2024-04-16 at 1 58 36 PM" src="https://github.com/zoepje/break-the-web/assets/144004461/d99dfd0a-1522-4cdd-8ce3-8f28b2a1546b">
@@ -16,7 +16,7 @@ Ik heb mijn middelbare school website getest www.bertrand.nl. Uit de lighthouse 
 
 Voor mobiel kwam er een score van 97 uit, naast de verbeterpunten voor desktop kwam er nog een verbeterpunt uit de test:
 
-* Largest Contentful Paint element: Het grootste element dat moet worden geladen duurt iets te lang met laden op de telefoon.
+* **Largest Contentful Paint element:** Het grootste element dat moet worden geladen duurt iets te lang met laden op de telefoon.
 
 <img width="468" alt="Screenshot 2024-04-16 at 2 30 24 PM" src="https://github.com/zoepje/break-the-web/assets/144004461/ace15dc1-124f-44a6-a7a2-ea00ef1766d7">
 <img width="468" alt="Screenshot 2024-04-16 at 2 25 39 PM" src="https://github.com/zoepje/break-the-web/assets/144004461/c0479f81-d5a5-4f62-9f7f-91deccb83219">
