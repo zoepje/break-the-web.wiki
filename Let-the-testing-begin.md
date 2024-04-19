@@ -22,11 +22,9 @@ Voor mobiel kwam er een score van 97 uit, naast de verbeterpunten voor desktop k
 <img width="468" alt="Screenshot 2024-04-16 at 2 25 39 PM" src="https://github.com/zoepje/break-the-web/assets/144004461/c0479f81-d5a5-4f62-9f7f-91deccb83219">
 
 # Afbeeldingen
+Als ik de afbeeldingen uit is de website ineens best wel leeg. Je kunt nog steeds door de website navigeren, maar niet alle images hebben een alt waardoor je niet weet wat er hoort te staan. Ze maken gebruik van afbeeldingen als achtergrond waardoor 
 
-
-# Custom fonts/ Icon fonts
-
-# Kleur & kleurenblindheid
+<img width="800" alt="Screenshot 2024-04-19 at 10 27 57 AM" src="https://github.com/zoepje/break-the-web/assets/144004461/447da7ed-dbf0-4614-a794-9418ee62092f">
 
 # Mouse/trackpad
 Ik heb de website proberen te bedienen zonder mijn muis te gebruiken. Ik heb door de website gaan tabben en er is geen focus om de elementen waardoor je niet ziet waar je op de website bent. 
